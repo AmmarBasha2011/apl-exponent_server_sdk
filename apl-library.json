@@ -1,0 +1,20 @@
+{
+  "name": "exponent_server_sdk",
+  "package": "exponent_server_sdk",
+  "version": "1.0.0",
+  "title": "مكتبة exponent_server_sdk — مكتبة exponent_server_sdk للغة APL للغة APL",
+  "description": "مكتبة exponent_server_sdk للغة APL. كلمات عربية للغة APL تلف حزمة exponent_server_sdk.",
+  "entry": "exponent_server_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "exponent_server_sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "exponent_server_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-exponent_server_sdk"
+}
