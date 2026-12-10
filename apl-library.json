@@ -3,7 +3,7 @@
  "package": "exponent_server_sdk",
  "version": "1.0.0",
  "title": "مكتبة exponent_server_sdk للغة APL",
- "description": "مكتبة exponent_server_sdk للغة APL. كلمات عربية للغة APL تلف حزمة exponent_server_sdk.",
+ "description": "إرسال إشعارات Expo من الخادم بأسماء عربية: تذاكر الإرسال والتحقق من استجابتها.",
  "entry": "exponent_server_sdk_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
